@@ -1,10 +1,18 @@
+-- =====================================================
+-- DML.sql - Inserimento dati di esempio
+-- Progetto: Magazzino Ricambi Auto
+-- Eseguire DOPO DDL.sql
+-- =====================================================
+
+USE magazzino_ricambi;
+
 -- FORNITORE
 INSERT INTO FORNITORE (ID_Fornitore, Nome_Azienda, Indirizzo, Telefono, Email, Partita_IVA) VALUES
 (1, 'AutoRicambi Lombardia S.r.l.', 'Via dell''Industria 12, Brescia', '0301234567', 'ordini@autoricambilombardia.it', '12345678901'),
 (2, 'Euro Parts S.p.A.', 'Via Torino 45, Torino', '0119876543', 'vendite@europarts.it', '23456789012'),
 (3, 'Ricambi Centro Italia S.r.l.', 'Via Emilia 8, Bologna', '0515551234', 'info@ricambicentro.it', '34567890123');
 
--- ARTICOLO
+-- ARTICOLO (le quantita sono gia coerenti con forniture e acquisti qui sotto)
 INSERT INTO ARTICOLO (ID_Articolo, Nome, Descrizione, Quantita_Magazzino, Prezzo, Marca, Categoria) VALUES
 (1, 'Filtro olio', 'Filtro olio motore universale a cartuccia', 147, 9.90, 'Bosch', 'Filtri'),
 (2, 'Pastiglie freno anteriori', 'Kit pastiglie freno asse anteriore', 39, 49.90, 'Brembo', 'Freni'),

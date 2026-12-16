@@ -1,3 +1,14 @@
+-- =====================================================
+-- DDL.sql - Creazione database e tabelle
+-- Progetto: Magazzino Ricambi Auto
+-- Eseguire per primo, poi DML.sql
+-- =====================================================
+
+DROP DATABASE IF EXISTS magazzino_ricambi;
+CREATE DATABASE magazzino_ricambi CHARACTER SET utf8mb4;
+USE magazzino_ricambi;
+
+-- Tabelle principali
 CREATE TABLE FORNITORE (
     ID_Fornitore INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     Nome_Azienda VARCHAR(100) NOT NULL,
@@ -26,6 +37,7 @@ CREATE TABLE CLIENTE (
     Indirizzo VARCHAR(150)
 );
 
+-- Tabelle di collegamento (create dopo, perche usano le chiavi esterne)
 CREATE TABLE FORNITURA (
     ID_Fornitura INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     ID_Fornitore INT UNSIGNED NOT NULL,
